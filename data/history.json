@@ -1,110 +1,5 @@
 [
   {
-    "time": "2026-10-30T14:25:36+00:00",
-    "id": "amzx",
-    "online": true,
-    "seconds": 0.934,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-30T14:25:36+00:00",
-    "id": "login",
-    "online": true,
-    "seconds": 0.804,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-30T14:25:36+00:00",
-    "id": "bio",
-    "online": true,
-    "seconds": 1.835,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-30T19:37:15+00:00",
-    "id": "amzx",
-    "online": true,
-    "seconds": 1.551,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-30T19:37:15+00:00",
-    "id": "login",
-    "online": true,
-    "seconds": 1.367,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-30T19:37:15+00:00",
-    "id": "bio",
-    "online": true,
-    "seconds": 2.243,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-30T23:16:03+00:00",
-    "id": "amzx",
-    "online": true,
-    "seconds": 1.708,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-30T23:16:03+00:00",
-    "id": "login",
-    "online": true,
-    "seconds": 1.393,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-30T23:16:03+00:00",
-    "id": "bio",
-    "online": true,
-    "seconds": 2.741,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-31T02:31:18+00:00",
-    "id": "amzx",
-    "online": true,
-    "seconds": 0.98,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-31T02:31:18+00:00",
-    "id": "login",
-    "online": true,
-    "seconds": 0.675,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-31T02:31:18+00:00",
-    "id": "bio",
-    "online": true,
-    "seconds": 1.465,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-31T08:51:05+00:00",
-    "id": "amzx",
-    "online": true,
-    "seconds": 0.117,
-    "detail": "HTTP 200 e conteúdo conferido"
-  },
-  {
-    "time": "2026-10-31T08:51:05+00:00",
-    "id": "login",
-    "online": false,
-    "seconds": 0.048,
-    "detail": "Conteúdo esperado ausente"
-  },
-  {
-    "time": "2026-10-31T08:51:05+00:00",
-    "id": "bio",
-    "online": false,
-    "seconds": 0.046,
-    "detail": "Conteúdo esperado ausente"
-  },
-  {
     "time": "2026-10-31T14:59:43+00:00",
     "id": "amzx",
     "online": true,
@@ -2412,6 +2307,27 @@
     "id": "bio",
     "online": true,
     "seconds": 2.594,
+    "detail": "HTTP 200 e conteúdo conferido"
+  },
+  {
+    "time": "2026-12-02T10:43:18+00:00",
+    "id": "amzx",
+    "online": true,
+    "seconds": 2.465,
+    "detail": "HTTP 200 e conteúdo conferido"
+  },
+  {
+    "time": "2026-12-02T10:43:18+00:00",
+    "id": "login",
+    "online": true,
+    "seconds": 1.913,
+    "detail": "HTTP 200 e conteúdo conferido"
+  },
+  {
+    "time": "2026-12-02T10:43:18+00:00",
+    "id": "bio",
+    "online": true,
+    "seconds": 3.432,
     "detail": "HTTP 200 e conteúdo conferido"
   }
 ]
