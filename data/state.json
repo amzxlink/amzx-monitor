@@ -2,30 +2,28 @@
   "amzx": {
     "pending": [],
     "status": "online",
-    "checked_at": "2026-12-09T08:51:00+00:00",
+    "checked_at": "2026-12-09T23:51:54+00:00",
     "detail": "HTTP 200 e conteúdo conferido",
-    "response_seconds": 0.146,
+    "response_seconds": 2.466,
     "slow_count": 0
   },
   "login": {
     "pending": [],
-    "status": "offline",
-    "checked_at": "2026-12-09T08:51:00+00:00",
-    "detail": "Conteúdo esperado ausente",
+    "status": "online",
+    "checked_at": "2026-12-09T23:51:54+00:00",
+    "detail": "HTTP 200 e conteúdo conferido",
     "slow_count": 0,
-    "response_seconds": 0.071,
-    "slow_active": false,
-    "down_since": "2026-12-09T08:51:00+00:00"
+    "response_seconds": 1.91,
+    "slow_active": false
   },
   "bio": {
     "pending": [],
-    "status": "offline",
-    "checked_at": "2026-12-09T08:51:00+00:00",
-    "detail": "Conteúdo esperado ausente",
-    "slow_count": 0,
-    "response_seconds": 0.08,
-    "slow_active": false,
-    "down_since": "2026-12-09T08:51:00+00:00"
+    "status": "online",
+    "checked_at": "2026-12-09T23:51:54+00:00",
+    "detail": "HTTP 200 e conteúdo conferido",
+    "slow_count": 1,
+    "response_seconds": 5.815,
+    "slow_active": false
   },
   "_monitor": {
     "pending": [],
@@ -37,7 +35,7 @@
         "expires_at": "2027-03-09T02:52:55+00:00"
       }
     },
-    "summary_day": "2026-12-07",
+    "summary_day": "2026-12-08",
     "push_queue": [],
     "push_seen": [
       "97f13ae3861a150fea1c6aedee328dba62a055c62141a45fb7b2fdbae48ec66f",
@@ -266,17 +264,21 @@
       "c93b392682ba9fdd6e6e9d52d03149f7f3a1de5137eed9ffa4d868f4a742124a",
       "12d76fa0d4ba03704df4680b4e5d81beef4b6e5d343622ec96da652d699538ea",
       "00616922db21d08d006b60e42bb437c4b8518b0fdd604ef5d7c2750b22d2b8f5",
-      "a268795d452db6e136a71ebe9f53e0762210155457f44aa01b071e11d57da5be"
+      "a268795d452db6e136a71ebe9f53e0762210155457f44aa01b071e11d57da5be",
+      "67edf4660af209e8a5808866a21b5d6863c226ff7d388f46214cdb0f76c7156c",
+      "a8404349b2e629e5eeee0ab56c0b6e79b5a371c4b148be3864e0c2ad44cc3d80",
+      "ffc02f36f930732bd561a456971438b7aadbf326bcb522c14149be756ba79d1f",
+      "0fb48147cce43a4015c2775631eb0a487282c0e849e653d16a6483143d4457c2"
     ],
     "push_configured": true,
     "push_devices": [
       "401a2f632d28c2bb8161cb544ec16744e4d8d6935d9a330e1dac723e89eba9be"
     ],
     "last_gap": {
-      "resumed_at": "2026-12-09T08:51:00+00:00",
-      "seconds": 32493
+      "resumed_at": "2026-12-09T23:51:54+00:00",
+      "seconds": 54042
     },
-    "completed_at": "2026-12-09T08:51:12+00:00",
-    "completed_run_id": "48264771529"
+    "completed_at": "2026-12-09T23:52:03+00:00",
+    "completed_run_id": "48434443264"
   }
 }
