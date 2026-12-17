@@ -2,36 +2,36 @@
   "amzx": {
     "pending": [],
     "status": "online",
-    "checked_at": "2026-12-16T21:57:18+00:00",
+    "checked_at": "2026-12-17T02:13:20+00:00",
     "detail": "HTTP 200 e conteúdo conferido",
-    "response_seconds": 1.534,
+    "response_seconds": 1.55,
     "slow_count": 0
   },
   "login": {
     "pending": [],
     "status": "online",
-    "checked_at": "2026-12-16T21:57:18+00:00",
+    "checked_at": "2026-12-17T02:13:20+00:00",
     "detail": "HTTP 200 e conteúdo conferido",
     "slow_count": 0,
-    "response_seconds": 1.0,
+    "response_seconds": 1.016,
     "slow_active": false
   },
   "bio": {
     "pending": [],
     "status": "online",
-    "checked_at": "2026-12-16T21:57:18+00:00",
+    "checked_at": "2026-12-17T02:13:20+00:00",
     "detail": "HTTP 200 e conteúdo conferido",
     "slow_count": 0,
-    "response_seconds": 2.916,
+    "response_seconds": 2.57,
     "slow_active": false
   },
   "_monitor": {
     "pending": [],
     "certificates": {
       "amzx.link": {
-        "checked_date": "2026-12-16",
+        "checked_date": "2026-12-17",
         "alert_level": "ok",
-        "days": 83,
+        "days": 82,
         "expires_at": "2027-03-09T02:52:55+00:00"
       }
     },
@@ -294,10 +294,10 @@
       "401a2f632d28c2bb8161cb544ec16744e4d8d6935d9a330e1dac723e89eba9be"
     ],
     "last_gap": {
-      "resumed_at": "2026-12-16T21:57:18+00:00",
-      "seconds": 29489
+      "resumed_at": "2026-12-17T02:13:20+00:00",
+      "seconds": 15358
     },
-    "completed_at": "2026-12-16T21:57:22+00:00",
-    "completed_run_id": "49914925601"
+    "completed_at": "2026-12-17T02:13:23+00:00",
+    "completed_run_id": "49957392307"
   }
 }
