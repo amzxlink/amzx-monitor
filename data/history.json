@@ -1741,5 +1741,26 @@
     "online": true,
     "seconds": 3.13,
     "detail": "HTTP 200 e conteúdo conferido"
+  },
+  {
+    "time": "2026-12-18T23:37:07+00:00",
+    "id": "amzx",
+    "online": true,
+    "seconds": 1.841,
+    "detail": "HTTP 200 e conteúdo conferido"
+  },
+  {
+    "time": "2026-12-18T23:37:07+00:00",
+    "id": "login",
+    "online": true,
+    "seconds": 1.49,
+    "detail": "HTTP 200 e conteúdo conferido"
+  },
+  {
+    "time": "2026-12-18T23:37:07+00:00",
+    "id": "bio",
+    "online": true,
+    "seconds": 2.951,
+    "detail": "HTTP 200 e conteúdo conferido"
   }
 ]
