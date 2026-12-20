@@ -2,36 +2,38 @@
   "amzx": {
     "pending": [],
     "status": "online",
-    "checked_at": "2026-12-19T21:58:14+00:00",
+    "checked_at": "2026-12-20T00:48:07+00:00",
     "detail": "HTTP 200 e conteúdo conferido",
-    "response_seconds": 1.416,
+    "response_seconds": 0.421,
     "slow_count": 0
   },
   "login": {
     "pending": [],
-    "status": "online",
-    "checked_at": "2026-12-19T21:58:14+00:00",
-    "detail": "HTTP 200 e conteúdo conferido",
+    "status": "offline",
+    "checked_at": "2026-12-20T00:48:07+00:00",
+    "detail": "Conteúdo esperado ausente",
     "slow_count": 0,
-    "response_seconds": 0.764,
-    "slow_active": false
+    "response_seconds": 0.342,
+    "slow_active": false,
+    "down_since": "2026-12-20T00:48:07+00:00"
   },
   "bio": {
     "pending": [],
-    "status": "online",
-    "checked_at": "2026-12-19T21:58:14+00:00",
-    "detail": "HTTP 200 e conteúdo conferido",
+    "status": "offline",
+    "checked_at": "2026-12-20T00:48:07+00:00",
+    "detail": "Conteúdo esperado ausente",
     "slow_count": 0,
-    "response_seconds": 2.224,
-    "slow_active": false
+    "response_seconds": 0.388,
+    "slow_active": false,
+    "down_since": "2026-12-20T00:48:07+00:00"
   },
   "_monitor": {
     "pending": [],
     "certificates": {
       "amzx.link": {
-        "checked_date": "2026-12-19",
+        "checked_date": "2026-12-20",
         "alert_level": "ok",
-        "days": 80,
+        "days": 79,
         "expires_at": "2027-03-09T02:52:55+00:00"
       }
     },
@@ -309,17 +311,20 @@
       "0f4f2b04a134ac63bfc1242895e236f9fde4231b05f22fabdbb783f8caed7eff",
       "5c385d8f1c6b8e0a55864f75813f17c82da9f14f19d37ff352694bc17f18a5a4",
       "ddcb51076bb70e2851db3672ecac2cd93307a5313650808cab5f6c05018b4162",
-      "552657e88c316efa5e645bcb83fe4899218244a1ca34d9ab716210abe464f24b"
+      "552657e88c316efa5e645bcb83fe4899218244a1ca34d9ab716210abe464f24b",
+      "ec173756f3889fdb2b0377db4c97acfa5bdeaa0d5ac874db3de902ca2fcafbb5",
+      "88a593df15794701043786883ab7b86f31b7c3f14c28a55403c3a211cc283003",
+      "2bacf0bf3310ed6278a63f1c1b71269f18eb033b130373eac6e0aad45ad6ee8b"
     ],
     "push_configured": true,
     "push_devices": [
       "401a2f632d28c2bb8161cb544ec16744e4d8d6935d9a330e1dac723e89eba9be"
     ],
     "last_gap": {
-      "resumed_at": "2026-12-19T21:58:14+00:00",
-      "seconds": 10975
+      "resumed_at": "2026-12-20T00:48:07+00:00",
+      "seconds": 10189
     },
-    "completed_at": "2026-12-19T21:58:18+00:00",
-    "completed_run_id": "50544864136"
+    "completed_at": "2026-12-20T00:48:21+00:00",
+    "completed_run_id": "50561314586"
   }
 }
