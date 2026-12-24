@@ -2,30 +2,28 @@
   "amzx": {
     "pending": [],
     "status": "online",
-    "checked_at": "2026-12-24T15:05:52+00:00",
+    "checked_at": "2026-12-24T20:38:16+00:00",
     "detail": "HTTP 200 e conteúdo conferido",
-    "response_seconds": 0.156,
+    "response_seconds": 2.197,
     "slow_count": 0
   },
   "login": {
     "pending": [],
-    "status": "offline",
-    "checked_at": "2026-12-24T15:05:52+00:00",
-    "detail": "Conteúdo esperado ausente",
+    "status": "online",
+    "checked_at": "2026-12-24T20:38:16+00:00",
+    "detail": "HTTP 200 e conteúdo conferido",
     "slow_count": 0,
-    "response_seconds": 0.122,
-    "slow_active": false,
-    "down_since": "2026-12-24T15:05:52+00:00"
+    "response_seconds": 1.618,
+    "slow_active": false
   },
   "bio": {
     "pending": [],
-    "status": "offline",
-    "checked_at": "2026-12-24T15:05:52+00:00",
-    "detail": "Conteúdo esperado ausente",
+    "status": "online",
+    "checked_at": "2026-12-24T20:38:16+00:00",
+    "detail": "HTTP 200 e conteúdo conferido",
     "slow_count": 0,
-    "response_seconds": 0.081,
-    "slow_active": false,
-    "down_since": "2026-12-24T15:05:52+00:00"
+    "response_seconds": 3.097,
+    "slow_active": false
   },
   "_monitor": {
     "pending": [],
@@ -350,17 +348,20 @@
       "5a98d360eb1b9d7045142ebd6905bc993f693c4854e11bad38c7efc5f9cc78df",
       "4c75409e95b0ba752e8764cceb9dbcf17df288cd65b0959ac3ddc284ba809c0d",
       "424fefaca9b85c58209e92b3e6121ab562d38833063623c303e3950b62e5492a",
-      "ccd914e962ae85121c8604d4f59b0fd7155ea7009d4f82064c5c0d089a4944e7"
+      "ccd914e962ae85121c8604d4f59b0fd7155ea7009d4f82064c5c0d089a4944e7",
+      "db40020e8d43e301d19e12d86d35502b644b0a40ed9c03033ab6b2c3fe33bb78",
+      "bcd2fb331c954a5a7d9fbe682f6e96cce68a1d3155c8c3c8b34bdab726e969d4",
+      "0cc2c97f54e8765c674027998e4d574c1c7d5d847598f09df1219ede30c13af9"
     ],
     "push_configured": true,
     "push_devices": [
       "401a2f632d28c2bb8161cb544ec16744e4d8d6935d9a330e1dac723e89eba9be"
     ],
     "last_gap": {
-      "resumed_at": "2026-12-24T15:05:52+00:00",
-      "seconds": 27212
+      "resumed_at": "2026-12-24T20:38:16+00:00",
+      "seconds": 19932
     },
-    "completed_at": "2026-12-24T15:06:04+00:00",
-    "completed_run_id": "51611012150"
+    "completed_at": "2026-12-24T20:38:22+00:00",
+    "completed_run_id": "51663040916"
   }
 }
