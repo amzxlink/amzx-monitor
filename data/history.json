@@ -1930,5 +1930,26 @@
     "online": true,
     "seconds": 2.138,
     "detail": "HTTP 200 e conteúdo conferido"
+  },
+  {
+    "time": "2026-12-27T19:41:13+00:00",
+    "id": "amzx",
+    "online": true,
+    "seconds": 0.154,
+    "detail": "HTTP 200 e conteúdo conferido"
+  },
+  {
+    "time": "2026-12-27T19:41:13+00:00",
+    "id": "login",
+    "online": false,
+    "seconds": 0.078,
+    "detail": "Conteúdo esperado ausente"
+  },
+  {
+    "time": "2026-12-27T19:41:13+00:00",
+    "id": "bio",
+    "online": false,
+    "seconds": 0.074,
+    "detail": "Conteúdo esperado ausente"
   }
 ]
