@@ -2,27 +2,27 @@
   "amzx": {
     "pending": [],
     "status": "online",
-    "checked_at": "2026-12-30T08:25:27+00:00",
+    "checked_at": "2026-12-30T16:26:36+00:00",
     "detail": "HTTP 200 e conteúdo conferido",
-    "response_seconds": 1.305,
+    "response_seconds": 1.081,
     "slow_count": 0
   },
   "login": {
     "pending": [],
     "status": "online",
-    "checked_at": "2026-12-30T08:25:27+00:00",
+    "checked_at": "2026-12-30T16:26:36+00:00",
     "detail": "HTTP 200 e conteúdo conferido",
     "slow_count": 0,
-    "response_seconds": 0.89,
+    "response_seconds": 0.692,
     "slow_active": false
   },
   "bio": {
     "pending": [],
     "status": "online",
-    "checked_at": "2026-12-30T08:25:27+00:00",
+    "checked_at": "2026-12-30T16:26:36+00:00",
     "detail": "HTTP 200 e conteúdo conferido",
     "slow_count": 0,
-    "response_seconds": 2.083,
+    "response_seconds": 1.858,
     "slow_active": false
   },
   "_monitor": {
@@ -35,7 +35,7 @@
         "expires_at": "2027-03-09T02:52:55+00:00"
       }
     },
-    "summary_day": "2026-12-28",
+    "summary_day": "2026-12-29",
     "push_queue": [],
     "push_seen": [
       "97f13ae3861a150fea1c6aedee328dba62a055c62141a45fb7b2fdbae48ec66f",
@@ -386,17 +386,19 @@
       "47645c498e6a40ec1b7487966666780d41666e636f00b8e1fecad3e6f07528e6",
       "6775f21b71c9c8bb4617633f844e7b1c3c7885bb0872e7c031199097f28de7e5",
       "b0f05921e5498ad042d853e02f40c05e70cb20acfee253b5383c6b48454a3628",
-      "8e7c5c0490bfdf0415746abacd4a71f8e08fd4f56680d436561e47cf66213de9"
+      "8e7c5c0490bfdf0415746abacd4a71f8e08fd4f56680d436561e47cf66213de9",
+      "1ad0f4cb35f1bce82b9967682ff54c1c9208c16690c4b263935e5a689ee67a66",
+      "980df34bc82746527eb924a57f40c4405f65704a4448a5950f4d5b3859d527b3"
     ],
     "push_configured": true,
     "push_devices": [
       "401a2f632d28c2bb8161cb544ec16744e4d8d6935d9a330e1dac723e89eba9be"
     ],
     "last_gap": {
-      "resumed_at": "2026-12-30T08:25:27+00:00",
-      "seconds": 25259
+      "resumed_at": "2026-12-30T16:26:36+00:00",
+      "seconds": 28864
     },
-    "completed_at": "2026-12-30T08:25:32+00:00",
-    "completed_run_id": "52711488878"
+    "completed_at": "2026-12-30T16:26:39+00:00",
+    "completed_run_id": "52791479431"
   }
 }
